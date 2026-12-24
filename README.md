@@ -195,7 +195,7 @@ entry/src/test/
 - **GitHub 账号：** [cycaoyu](https://github.com/cycaoyu)
 - **仓库地址：** https://github.com/cycaoyu/harmony-dorm-linklab
 - **分支：** `main`
-- **本地仓库：** 已由曹煜的 Git 身份建立 6 条实际提交（功能、测试、需求文档、截图/录屏、个人报告、GitHub 信息回填）。
+- **本地仓库：** 已由曹煜的 Git 身份建立 7 条实际提交（功能、测试、需求文档、截图/录屏、个人报告、GitHub 信息回填、最终报告替换）。
 
 学习通作业答案处请同步填写：
 
