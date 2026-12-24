@@ -190,25 +190,21 @@ entry/src/test/
 - [个人期末报告（Word）](docs/鸿蒙高级应用开发工程师认证-20230313134-曹煜-期末大作业报告.docx)
 - [个人期末报告（PDF 预览）](docs/鸿蒙高级应用开发工程师认证-20230313134-曹煜-期末大作业报告.pdf)
 
-## 提交前必须完成
+## 仓库信息
 
-本项目本地代码、测试、截图与录屏已完成。以下两项为课程交付的硬性要求，需要账号持有人完成：
+- **GitHub 账号：** [cycaoyu](https://github.com/cycaoyu)
+- **仓库地址：** https://github.com/cycaoyu/harmony-dorm-linklab
+- **分支：** `main`
+- **本地仓库：** 已由曹煜的 Git 身份建立 6 条实际提交（功能、测试、需求文档、截图/录屏、个人报告、GitHub 信息回填）。
 
-1. 注册/使用一个 **可用的唯一 GitHub 用户名**（`cy` 已被其他用户占用，建议如 `cy-linklab` 或 `cy-20230313134`）；
-2. 新建仓库（建议名 `harmony-dorm-linklab`），将本地提交推送到远端，然后把**用户名**和**仓库 URL**同时写入：
+学习通作业答案处请同步填写：
 
-   - 学习通作业答案处；
-   - 本 README 的本节；
-   - `docs/软件需求说明书.docx` 和报告基本信息。
-
-本地仓库已经包含真实代码和提交历史，远端推送后即可核验。推送示例：
-
-```bash
-git remote add origin https://github.com/<GitHub用户名>/harmony-dorm-linklab.git
-git push -u origin main
+```text
+GitHub 账号：cycaoyu
+GitHub 仓库链接：https://github.com/cycaoyu/harmony-dorm-linklab
 ```
 
-推送后请同时核对：提交历史中的作者邮箱是否为 `3308682911@qq.com`，GitHub 账号与报告/README 中的用户名是否一致。
+提交前如需再次核对，可执行 `git -C LinkLab log --oneline` 查看提交历史。
 
 ## 已知限制
 
