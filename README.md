@@ -187,7 +187,8 @@ entry/src/test/
 - [软件需求说明书（Word）](docs/软件需求说明书.docx)
 - [软件需求说明书（Markdown）](docs/软件需求说明书.md)
 - [验证证据](docs/evidence/README.md)
-- [个人期末报告](docs/鸿蒙高级应用开发工程师认证-20230313134-曹煜-期末大作业报告.docx)
+- [个人期末报告（Word）](docs/鸿蒙高级应用开发工程师认证-20230313134-曹煜-期末大作业报告.docx)
+- [个人期末报告（PDF 预览）](docs/鸿蒙高级应用开发工程师认证-20230313134-曹煜-期末大作业报告.pdf)
 
 ## 提交前必须完成
 
@@ -200,7 +201,14 @@ entry/src/test/
    - 本 README 的本节；
    - `docs/软件需求说明书.docx` 和报告基本信息。
 
-本地仓库已经包含真实代码和提交历史，远端推送后即可核验。
+本地仓库已经包含真实代码和提交历史，远端推送后即可核验。推送示例：
+
+```bash
+git remote add origin https://github.com/<GitHub用户名>/harmony-dorm-linklab.git
+git push -u origin main
+```
+
+推送后请同时核对：提交历史中的作者邮箱是否为 `3308682911@qq.com`，GitHub 账号与报告/README 中的用户名是否一致。
 
 ## 已知限制
 
